@@ -1,153 +1,110 @@
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img src="assets/hero-light.svg" width="100%" alt="Alekha — AI Engineer. Applied AI, ML systems, generative AI. Building intelligent systems from experiments to production.">
+  <source media="(max-width: 1011px)" srcset="assets/hero-narrow.svg">
+  <img src="assets/hero.svg" width="100%" alt="Gujuri Alekha, Data Scientist & AI / ML Engineer. Chart: Walmart sales of one grocery product and the StockWise four-week forecast with its 80% band.">
 </picture>
-
-<p align="center">
-  <a href="https://alekha1234.github.io/alekha1234/"><b>Interactive 3D lab</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://gujurialekha.github.io/">Portfolio</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gujurialekha/">LinkedIn</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://gujurialekha.github.io/blog/">Blog</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://alekha1234.github.io/gujurialekha.github.io/my_documents/resume/gujuri_alekha_resume.pdf">Resume</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:gujurialekha@gmail.com">Email</a>&nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.kaggle.com/gujurialekha">Kaggle</a>
 </p>
 
-I take machine-learning models from a rough problem statement to a service someone else can call, and stay with them through integration, release and whatever breaks afterwards.
+<a href="https://gujurialekha.github.io/my_documents/resume/gujuri_alekha_resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-resume-dark.svg"><img src="assets/button-resume-light.svg" height="44" alt="Resume"></picture></a>
+<a href="https://gujurialekha.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-portfolio-dark.svg"><img src="assets/button-portfolio-light.svg" height="44" alt="Portfolio"></picture></a>
+<a href="https://www.linkedin.com/in/gujurialekha/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-linkedin-dark.svg"><img src="assets/button-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+<a href="mailto:gujurialekha@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-email-dark.svg"><img src="assets/button-email-light.svg" height="44" alt="Email"></picture></a>
 
-Associate Data Scientist at Trinity Mobility (Bengaluru), working on smart-city ML: forecasting and decision pipelines, FastAPI inference services, a model registry with single-click CI/CD, and LLM-generated summaries that let command-centre operators read *why* an alert fired instead of raw model output. Completing an MCA in Machine Learning & AI alongside.
+I'm Gujuri Alekha, a data scientist in Bengaluru. I take machine-learning models from a rough problem statement to a service someone else can call, and stay with them through integration, release and whatever breaks afterwards.
 
-<br>
+**Associate Data Scientist at Trinity Mobility.** Open to AI/ML and data science roles.
 
-## `01` — What I build
+## Projects
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/system-map-dark.svg">
-  <img src="assets/system-map-light.svg" width="100%" alt="System map: data, features, models, FastAPI service, model registry and CI, operators reading LLM summaries.">
-</picture>
+<p align="center">
+<a href="https://github.com/gujurialekha/StockWise-Inventory-Decision-Support"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-stockwise-dark.svg"><img src="assets/card-stockwise-light.svg" width="420" alt="StockWise: weekly demand forecasts and order suggestions for 100 products. 12 models compared. Worked example: 65 available, target 105, order 40."></picture></a>
+<a href="https://github.com/gujurialekha/resume-parser"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-resume-parser-dark.svg"><img src="assets/card-resume-parser-light.svg" width="420" alt="resume-parser: turns PDF resumes into searchable fields in SQLite. Prototype."></picture></a>
+<a href="https://github.com/gujurialekha/Face-Mask-Detection-Using-YoloV5-Model"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-face-mask-dark.svg"><img src="assets/card-face-mask-light.svg" width="420" alt="Face-mask detection: YOLOv5s, fine-tuned to find faces with and without masks. 0.871 mAP@0.5."></picture></a>
+<a href="https://github.com/gujurialekha/End-to-End-Machine-Learning-Project"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-end-to-end-ml-dark.svg"><img src="assets/card-end-to-end-ml-light.svg" width="420" alt="End-to-End ML: six regressors compared, then served through a Flask form."></picture></a>
+</p>
 
-Everything I work on has the same shape: **data in → model → service → someone acts on the output.** What differs is which stage is the hard part.
+- **[StockWise](https://github.com/gujurialekha/StockWise-Inventory-Decision-Support)** takes you from demand forecast to order in a Streamlit app, under an Apache-2.0 licence.
+- **[resume-parser](https://github.com/gujurialekha/resume-parser)** comes with a Streamlit interface and an MIT licence.
+- **[Face-mask detection](https://github.com/gujurialekha/Face-Mask-Detection-Using-YoloV5-Model)** scores 0.871 mAP@0.5 on 290 validation images.
+- **[End-to-End ML](https://github.com/gujurialekha/End-to-End-Machine-Learning-Project)** predicts a student's maths score from a web form.
 
-- A three-stage irrigation decision pipeline — forecast conditions, decide whether to irrigate, predict for how long — behind one FastAPI call.
-- A no-code ML platform: SQL / API / file ingestion, visual feature engineering, model training with built-in validation, a model registry, MLflow tracking, Evidently drift checks and coverage-gated single-click CI/CD.
-- RAG and agentic LLM workflows that turn model alerts into grounded, plain-language summaries for command-centre operators; SHAP for explainability.
-- A section-aware document-extraction library with CI and releases; a modular scikit-learn pipeline with a Flask front end; computer-vision fine-tuning experiments; classical-NLP reference notebooks.
+Smaller work: [image classifiers](https://github.com/gujurialekha/Computer-Vision-Object-Detection) (ResNet50, a CNN for jellyfish species, a CIFAR-10 baseline) and [NLP notebooks](https://github.com/gujurialekha/Natural-Language-Processing) (text cleaning to TF-IDF, step by step).
 
-No accuracy, latency or throughput numbers appear on this page until an evaluation harness produces them.
+## At work
 
-<br>
+<p align="center">
+<a href="https://gujurialekha.github.io/projects/smart-irrigation-pipeline/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-irrigation-dark.svg"><img src="assets/card-irrigation-light.svg" width="420" alt="Smart Irrigation case study: three chained models behind one FastAPI request."></picture></a>
+<a href="https://gujurialekha.github.io/projects/ml-composer-platform/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-composer-dark.svg"><img src="assets/card-composer-light.svg" width="420" alt="ML Composer case study: a no-code platform for training and judging models."></picture></a>
+</p>
 
-## `02` — Now
+The code is private, so the cards open case studies. Open a project below to see what I built.
 
-`[FUTURE PROJECT]` **docparse** — growing [resume-parser](https://github.com/alekha1234/resume-parser) into an intelligent document-processing service: a FastAPI `/parse` endpoint, rule-based and LLM extractors behind one schema, a field-level evaluation harness on synthetic fixtures, and a Docker image.
-First milestone: labelled fixtures + evaluation script. Progress will be visible in the repository, not claimed here.
+<details open>
+<summary><b>Smart Irrigation</b></summary>
 
-<br>
+Three chained models that forecast soil and weather, decide whether to irrigate, and predict for how long. One FastAPI request returns the whole decision. Alerts reach the city command centre with a short AI-written summary of what triggered them. The summaries use retrieval (RAG), so they stay tied to real data; my [AI Lab](https://gujurialekha.github.io/#ai-lab) shows how.
 
-## `03` — Flagship
-
-### [resume-parser](https://github.com/alekha1234/resume-parser)
-
-Section-aware extraction of structured data from resumes (PDF, DOCX, TXT): contact, education, experience, projects, skills, certifications — into typed records and a SQLite store, with a Streamlit UI for upload and search.
-
-| | |
-|---|---|
-| **Problem** | Resumes are free-form. Every ATS, recruiter tool and HR dataset starts with the same unglamorous step: turning them into fields you can query. |
-| **Approach** | PyMuPDF text extraction → section detection → one extractor per section (regex + spaCy heuristics for experience, projects, education, contact) → dataclass schema → SQLAlchemy store. |
-| **Stack** | Python 3.12 · PyMuPDF · spaCy · SQLAlchemy · Streamlit · uv · ruff · GitHub Actions |
-| **Engineering** | Packaged library (`pyproject.toml` + lockfile), lint gate on the development branch, auto-tagged release on every push to main, PR-based workflow. |
-| **Status** | v1.0 — library + UI. Next: `/parse` API, LLM extractor, evaluation harness, Docker. Accuracy: not yet measured — the harness comes first. |
-
-<br>
-
-## `04` — Selected work
-
-**[End-to-End-Machine-Learning-Project](https://github.com/alekha1234/End-to-End-Machine-Learning-Project)** · ML pipeline + Flask
-Problem: most notebooks never become software. Approach: separate components for ingestion → transformation (`ColumnTransformer` pipeline) → a trainer that benchmarks six regressors (Random Forest, Gradient Boosting, XGBoost, AdaBoost, Decision Tree, Linear), plus a prediction pipeline and a Flask form that calls it. Decision: each stage is a class with a config dataclass so stages can be swapped without touching the app. Custom logger and exception modules. *Stack: scikit-learn · XGBoost · Flask · pandas.*
-
-**[Face-Mask-Detection-Using-YoloV5-Model](https://github.com/alekha1234/Face-Mask-Detection-Using-YoloV5-Model)** · object detection
-Fine-tuning YOLOv5 on an annotated face-mask dataset for mask / no-mask localisation. Covers dataset preparation, training configuration and inference on images. Result: `[NEEDS INPUT — mAP from the notebook's final run]`. *Stack: YOLOv5 (PyTorch) · OpenCV.*
-
-**[Computer-Vision-Object-Detection](https://github.com/alekha1234/Computer-Vision-Object-Detection)** · classification lab
-Three image classifiers: ResNet50 transfer learning (cat vs dog), a CNN for marine jellyfish species, and a CIFAR-10 baseline. Useful as a comparison of transfer learning vs training from scratch on small datasets. *Stack: TensorFlow · Keras.*
-
-**[Natural-Language-Processing](https://github.com/alekha1234/Natural-Language-Processing)** · text foundations
-Step-by-step notebooks for text cleaning, one-hot, bag-of-words, TF-IDF and n-grams — the pre-transformer baseline I still reach for first on tabular text. *Stack: NLTK · scikit-learn.*
-
-**Smart Irrigation — 3-stage ML pipeline & command-centre integration** · Trinity Mobility
-Forecast soil and weather conditions → classify whether irrigation should run → regress its duration, each stage feeding the next; integrated into a FastAPI service with AI-generated alert summaries for operators. *Stack: Python · FastAPI · scikit-learn · pandas · PySpark · Delta Lake.*
-
-**ML Composer — no-code machine-learning platform** · Trinity Mobility
-Lets people without an ML background ingest data from SQL, big-data platforms, APIs and files, explore and transform it visually, train regression / classification / clustering models, and judge them with built-in evaluation before anything reaches production. Model registry, MLflow, Evidently AI, coverage-gated single-click CI/CD. *Stack: Python · Flask · FastAPI · scikit-learn · PySpark · MLflow · Evidently AI.*
-
-**Smart Energy — grid simulation engine & synthetic telemetry** · Trinity Mobility
-Physics-informed synthetic generation of load curves, peak events and anomalies at 15-minute, hourly and daily resolution for training and validating demand-response and fault-detection models. *Stack: Python · Pandapower · NetworkX · NumPy · Parquet.*
-
-<br>
-
-## `05` — AI Engineering Lab
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/lab-dark.svg">
-  <img src="assets/lab-light.svg" width="100%" alt="AI Engineering Lab: 01 Document AI, 02 Decision pipelines, 03 Model serving, 04 MLOps and registry, 05 LLM systems, 06 Computer vision, 07 AI evaluation, 08 Explainability.">
-</picture>
-
-<details>
-<summary>Text version</summary>
-
-| # | Area | What it means in practice |
-|---|---|---|
-| 01 | Document AI | section-aware extraction from resumes → typed records |
-| 02 | Decision pipelines | forecast → decide → duration, returned by one API call |
-| 03 | Model serving | FastAPI + Pydantic inference services; Flask / Streamlit demos |
-| 04 | MLOps & registry | model registry, MLflow, Evidently drift, single-click CI/CD |
-| 05 | LLM systems | alert summarization, RAG, agentic workflows for operators |
-| 06 | Computer vision | YOLOv5 fine-tuning, ResNet50 transfer, CNN classifiers |
-| 07 | AI evaluation | field-level evaluation harness for document extraction (planned) |
-| 08 | Explainability | SHAP + feature importance on production models |
 </details>
 
-<br>
-
-## `06` — Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img src="assets/stack-light.svg" width="100%" alt="Stack by layer. Generative AI: LLM summarization, RAG pipelines, agentic workflows, prompt design. ML and DL: scikit-learn, time-series forecasting, anomaly detection, TensorFlow and Keras, YOLOv5, SHAP. Services: FastAPI, Pydantic, Flask, REST design, Streamlit. Infra and MLOps: GitHub Actions, uv and ruff, model registry, MLflow, Evidently AI, Docker planned. Data: Python, pandas and NumPy, PySpark and Delta Lake, Parquet, SQL and SQLAlchemy, Neo4j, PyMuPDF and spaCy.">
-</picture>
-
 <details>
-<summary>Text version</summary>
+<summary><b>ML Composer</b></summary>
 
-- **Generative AI** — LLM summarization · RAG pipelines · agentic workflows · prompt design
-- **ML / DL** — scikit-learn · time-series forecasting · anomaly detection · TensorFlow / Keras · YOLOv5 (PyTorch) · SHAP
-- **Services** — FastAPI · Pydantic · Flask · REST design · Streamlit
-- **Infra / MLOps** — GitHub Actions · uv · ruff · model registry · MLflow · Evidently AI · Docker *(planned)*
-- **Data** — Python · pandas · NumPy · PySpark · Delta Lake · Parquet · SQL / SQLAlchemy · Neo4j · PyMuPDF · spaCy
+A no-code platform for training and judging models. I built the model registry workflow, a reusable single-click deployment module, and the automated test and coverage gate for its Flask service.
+
 </details>
 
-<br>
+<details>
+<summary><b>Smart Energy</b></summary>
 
-## `07` — Interactive lab
+A simulation engine that generates synthetic load curves, peaks and faults for training demand and fault-detection models. [Read the case study](https://gujurialekha.github.io/projects/smart-energy-grid-simulation/).
 
-<a href="https://alekha1234.github.io/alekha1234/"><img src="assets/lab-3d-preview.png" width="100%" alt="Preview of the interactive 3D lab: eight coloured nodes on a ring around a central core, with a detail panel."></a>
+</details>
 
-**[Open the 3D lab →](https://alekha1234.github.io/alekha1234/)** — the eight areas above as an orbitable 3D graph. Drag to rotate, hover or tap a node for what it is, what it runs on, and where the code lives.
+## Open source
 
-What you can check on this GitHub today, without opening a notebook:
+- **[oemof-demand #86](https://github.com/oemof/oemof-demand/pull/86):** proposed support for older NumPy and pandas versions. Closed without merging, February 2026.
+- **[darts #2751](https://github.com/unit8co/darts/issues/2751):** reported that saved TFT models could not predict after loading under PyTorch 2.6 and later. Closed as completed.
 
-- **CI with a release path** — resume-parser: dependency sync and lint on the development branch, automatic version tag + release on main.
-- **Packaging** — `pyproject.toml` + lockfile, `src/` layout, tagged releases.
-- **Modular pipeline** — End-to-End-Machine-Learning-Project: ingestion, transformation, trainer and prediction pipeline as separate components with config dataclasses, logging and custom exceptions.
-- **Serving** — a Flask prediction endpoint and a Streamlit app.
+Issues and pull requests are welcome on my repositories. In resume-parser, DOCX support and labelled test documents are good places to start.
 
-What I'm adding publicly, in this order: **tests → evaluation harness → FastAPI service → Docker image.** Latency, throughput and accuracy figures will appear here once they come out of that harness, not before.
+## How I work
 
-<br>
+- **Report the result you got.** In StockWise, a simple last-week baseline beat my models on the final test weeks. The README says so, and nothing was retuned afterwards.
+- **Say what doesn't work yet.** Prototypes are labelled as prototypes, and numbers appear only once they are measured.
+- **Explain the decision.** Operators get a decision and the reason for it.
+- **Let a script do the checking.** [A small check](scripts/check.py) tests this page's links every week.
 
-## `08` — Find me
+## Writing
 
-[Portfolio](https://gujurialekha.github.io/) · [LinkedIn](https://www.linkedin.com/in/gujurialekha/) · [Blog](https://gujurialekha.github.io/blog/) · [Resume](https://alekha1234.github.io/gujurialekha.github.io/my_documents/resume/gujuri_alekha_resume.pdf) · [gujurialekha@gmail.com](mailto:gujurialekha@gmail.com) · [Kaggle](https://www.kaggle.com/gujurialekha) · Bengaluru, India
+- [White noise and random walks in time series analysis](https://gujurialekha.github.io/blog/time-series/03-white-noise-and-random-walks.html) · 18 Oct 2026
+- [Stationarity in time series analysis](https://gujurialekha.github.io/blog/time-series/02-stationarity.html) · 11 Oct 2026
+- [Time series analysis and decomposition](https://gujurialekha.github.io/blog/time-series/01-time-series-analysis.html) · 4 Oct 2026
 
-<sub>MCA, Machine Learning & AI — Lovely Professional University (2025–2027) · B.Sc. Physics — Science Degree College, Kukudakhandi (2018–2021)<br>
-Certified Data Scientist — IABAC (2023) · Certified Data Scientist — NASSCOM FutureSkills Prime / MeitY (2023) · Data Science Immersive — DataMites (2023)</sub>
+More on the [blog](https://gujurialekha.github.io/blog/).
+
+## Tools
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-models-dark.svg"><img src="assets/tools-models-light.svg" width="420" alt="Models: scikit-learn, LightGBM, TensorFlow, YOLOv5, Forecasting, LLM summaries."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-services-dark.svg"><img src="assets/tools-services-light.svg" width="420" alt="Services and data: Python, SQL, FastAPI, Flask, Streamlit, MLflow."></picture>
+</p>
+
+<details>
+<summary><b>All tools</b></summary>
+
+- **Models:** scikit-learn, LightGBM, TensorFlow, Keras, YOLOv5, SHAP, time-series forecasting, anomaly detection, LLM summaries, RAG pipelines, agentic workflows, prompt design
+- **Services and data:** Python, SQL, FastAPI, Pydantic, Flask, Streamlit, MLflow, Evidently AI, GitHub Actions, uv, pandas, NumPy, PySpark, Delta Lake, Parquet, Neo4j
+
+</details>
+
+## Next
+
+**docparse** (planned) grows resume-parser into a document-processing service. Labelled test documents and an accuracy script come first, then an API and an LLM extractor to compare against the rules.
+
+## Background
+
+- **MCA, Machine Learning & AI:** Lovely Professional University, 2025–2027 (in progress)
+- **B.Sc. Physics:** Science Degree College, Kukudakhandi, 2018–2021
+- **Certifications (2023):** IABAC Certified Data Scientist · NASSCOM FutureSkills Prime Certified Data Scientist · DataMites Data Science Immersive
+
+More on [Kaggle](https://www.kaggle.com/gujurialekha).

@@ -1,0 +1,19 @@
+name: Check profile
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1" # links can break without a commit
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/check.py
+      - name: Artwork matches scripts/art.py
+        run: python3 scripts/art.py && git diff --exit-code assets

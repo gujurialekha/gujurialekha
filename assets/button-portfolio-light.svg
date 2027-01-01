@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="44" viewBox="0 0 130 44" role="img" aria-labelledby="t" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">Portfolio</title>
+<rect x="1" y="1" width="128" height="42" rx="10" fill="#EDF3FC" stroke="#CBD7E8" stroke-width="2"/>
+<path transform="translate(16 13) scale(.75)" d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20" fill="none" stroke="#0B1220" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="27.5" font-size="16" font-weight="600" fill="#0B1220" text-anchor="start">Portfolio</text>
+</svg>

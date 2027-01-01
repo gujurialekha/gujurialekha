@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="312" viewBox="0 0 415 312" role="img" aria-labelledby="t" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">ML Composer: A no-code platform for training and judging models.</title>
+<style>@media (prefers-reduced-motion:no-preference){
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out}
+.show{animation:show .6s 1.2s ease-out backwards}
+.flow{animation:flow 6s linear infinite}
+.ping,.lock,.blink{transform-box:fill-box;transform-origin:center}
+.ping{animation:ping 6s ease-out infinite}
+.lock{animation:lock 6s ease-out infinite}
+.blink{animation:blink 6s infinite}
+.fill{transform-box:fill-box;transform-origin:left;animation:fill 6s ease-out infinite}
+.late{animation:late 6s infinite}
+.scan{animation:scan 6s ease-in-out infinite}
+.lit{animation:lit 6s infinite}
+.turn{transform-origin:330px 72px;animation:turn 6s 3.2s ease-in-out infinite}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes show{from{opacity:0}}
+@keyframes flow{from{stroke-dashoffset:14}22%,to{stroke-dashoffset:-100}}
+@keyframes ping{from{opacity:.9;transform:scale(1)}18%,to{opacity:0;transform:scale(1.3)}}
+@keyframes lock{from{transform:scale(1.14)}8%,to{transform:scale(1)}}
+@keyframes blink{from,57%,61%,to{transform:scaleY(1)}59%{transform:scaleY(.1)}}
+@keyframes fill{from{transform:scaleX(0)}14%,to{transform:scaleX(1)}}
+@keyframes late{from,9%{opacity:0}14%,to{opacity:1}}
+@keyframes scan{from{opacity:0;transform:translateY(0)}3%,22%{opacity:1}25%,to{opacity:0;transform:translateY(104px)}}
+@keyframes lit{from,16%,to{opacity:0}4%{opacity:1}}
+@keyframes turn{30%,to{transform:rotate(360deg)}}
+}</style>
+<defs><clipPath id="c"><rect x="0" y="0" width="415" height="312" rx="16" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<g clip-path="url(#c)"><rect x="0" y="0" width="415" height="312" rx="0" fill="#070B14" stroke="none" stroke-width="2"/><rect x="0" y="0" width="415" height="166" rx="0" fill="#0D1729" stroke="none" stroke-width="2"/></g>
+<path d="M110 83 C132 83 128 45 150 45" fill="none" stroke="#4A5D7C" stroke-width="2.5"/>
+<path class="flow" d="M110 83 C132 83 128 45 150 45" pathLength="100" fill="none" stroke="#3B82F6" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:0.0s"/>
+<path d="M191 66 V102" fill="none" stroke="#4A5D7C" stroke-width="2.5"/>
+<path class="flow" d="M191 66 V102" pathLength="100" fill="none" stroke="#3B82F6" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:1.3s"/>
+<path d="M232 123 C262 123 254 83 284 83" fill="none" stroke="#4A5D7C" stroke-width="2.5"/>
+<path class="flow" d="M232 123 C262 123 254 83 284 83" pathLength="100" fill="none" stroke="#3B82F6" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:2.6s"/>
+<g class="lit" opacity="0" style="animation-delay:0.0s"><rect x="23" y="57" width="92" height="52" rx="13" fill="none" stroke="#4A5D7C" stroke-width="2.5"/></g>
+<rect x="28" y="62" width="82" height="42" rx="9" fill="#1B2A44" stroke="#4A5D7C" stroke-width="2.5"/>
+<text x="69.0" y="89" font-size="18" font-weight="600" fill="#F8FAFC" text-anchor="middle">Data</text>
+<g class="lit" opacity="0" style="animation-delay:1.3s"><rect x="145" y="19" width="92" height="52" rx="13" fill="none" stroke="#3B82F6" stroke-width="2.5"/></g>
+<rect x="150" y="24" width="82" height="42" rx="9" fill="#1B2A44" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="191.0" y="51" font-size="18" font-weight="600" fill="#F8FAFC" text-anchor="middle">Train</text>
+<g class="lit" opacity="0" style="animation-delay:2.6s"><rect x="145" y="97" width="92" height="52" rx="13" fill="none" stroke="#3B82F6" stroke-width="2.5"/></g>
+<rect x="150" y="102" width="82" height="42" rx="9" fill="#1B2A44" stroke="#3B82F6" stroke-width="2.5"/>
+<text x="191.0" y="129" font-size="18" font-weight="600" fill="#F8FAFC" text-anchor="middle">Judge</text>
+<g class="lit" opacity="0" style="animation-delay:3.9s"><rect x="279" y="57" width="110" height="52" rx="13" fill="none" stroke="#D97706" stroke-width="2.5"/></g>
+<rect x="284" y="62" width="100" height="42" rx="9" fill="#1B2A44" stroke="#D97706" stroke-width="2.5"/>
+<text x="334.0" y="89" font-size="18" font-weight="600" fill="#F8FAFC" text-anchor="middle">Deploy</text>
+<g fill="#F8FAFC" transform="translate(24 206) scale(0.0270 -0.0270)"><path transform="translate(0 0)" d="M66 0V700H311L432 90H450L571 700H816V0H688V603H670L550 0H332L212 603H194V0Z"/><path transform="translate(874 0)" d="M66 0V700H198V120H518V0Z"/><path transform="translate(1654 0)" d="M332 -14Q202 -14 126 58Q50 131 50 266V434Q50 569 126 642Q202 714 332 714Q461 714 532 644Q602 573 602 450V444H472V454Q472 516 438 556Q403 596 332 596Q262 596 222 553Q182 510 182 436V264Q182 191 222 148Q262 104 332 104Q403 104 438 144Q472 185 472 246V264H602V250Q602 127 532 56Q461 -14 332 -14Z"/><path transform="translate(2290 0)" d="M306 -14Q232 -14 173 16Q114 46 80 103Q46 160 46 240V256Q46 336 80 393Q114 450 173 480Q232 510 306 510Q380 510 439 480Q498 450 532 393Q566 336 566 256V240Q566 160 532 103Q498 46 439 16Q380 -14 306 -14ZM306 98Q364 98 402 136Q440 173 440 243V253Q440 323 402 360Q365 398 306 398Q248 398 210 360Q172 323 172 253V243Q172 173 210 136Q248 98 306 98Z"/><path transform="translate(2894 0)" d="M70 0V496H194V442H212Q225 467 255 486Q285 504 334 504Q387 504 419 484Q451 463 468 430H486Q503 462 534 483Q565 504 622 504Q668 504 706 484Q743 465 766 426Q788 386 788 326V0H662V317Q662 358 641 378Q620 399 582 399Q539 399 516 372Q492 344 492 293V0H366V317Q366 358 345 378Q324 399 286 399Q243 399 220 372Q196 344 196 293V0Z"/><path transform="translate(3740 0)" d="M70 -200V496H194V436H212Q229 465 265 488Q301 510 368 510Q428 510 479 480Q530 451 561 394Q592 337 592 256V240Q592 159 561 102Q530 45 479 16Q428 -14 368 -14Q323 -14 292 -4Q262 7 244 24Q225 40 214 57H196V-200ZM330 96Q389 96 428 134Q466 171 466 243V253Q466 325 427 362Q388 400 330 400Q272 400 233 362Q194 325 194 253V243Q194 171 233 134Q272 96 330 96Z"/><path transform="translate(4370 0)" d="M306 -14Q232 -14 173 16Q114 46 80 103Q46 160 46 240V256Q46 336 80 393Q114 450 173 480Q232 510 306 510Q380 510 439 480Q498 450 532 393Q566 336 566 256V240Q566 160 532 103Q498 46 439 16Q380 -14 306 -14ZM306 98Q364 98 402 136Q440 173 440 243V253Q440 323 402 360Q365 398 306 398Q248 398 210 360Q172 323 172 253V243Q172 173 210 136Q248 98 306 98Z"/><path transform="translate(4974 0)" d="M276 -14Q179 -14 117 28Q55 70 42 148L158 178Q165 143 182 123Q198 103 222 94Q247 86 276 86Q320 86 341 102Q362 117 362 140Q362 163 342 176Q322 188 278 196L250 201Q198 211 155 228Q112 246 86 277Q60 308 60 357Q60 431 114 470Q168 510 256 510Q339 510 394 473Q449 436 466 376L349 340Q341 378 316 394Q292 410 256 410Q220 410 201 398Q182 385 182 363Q182 339 202 328Q222 316 256 310L284 305Q340 295 386 278Q431 262 458 232Q484 201 484 149Q484 71 428 28Q371 -14 276 -14Z"/><path transform="translate(5490 0)" d="M296 -14Q222 -14 166 18Q109 49 78 106Q46 164 46 242V254Q46 332 77 390Q108 447 164 478Q220 510 294 510Q367 510 421 478Q475 445 505 388Q535 330 535 254V211H174Q176 160 212 128Q248 96 300 96Q353 96 378 119Q403 142 416 170L519 116Q505 90 478 60Q452 29 408 8Q364 -14 296 -14ZM175 305H407Q403 348 372 374Q342 400 293 400Q242 400 212 374Q182 348 175 305Z"/><path transform="translate(6059 0)" d="M70 0V496H194V440H212Q223 470 248 484Q274 498 308 498H368V386H306Q258 386 227 360Q196 335 196 282V0Z"/></g>
+<text x="24" y="234" font-size="18" font-weight="400" fill="#A9B6CA" text-anchor="start">A no-code platform for training and</text>
+<text x="24" y="258" font-size="18" font-weight="400" fill="#A9B6CA" text-anchor="start">judging models.</text>
+<text x="24" y="292" font-size="17" font-weight="600" fill="#F8FAFC" text-anchor="start">Case study</text>
+<path d="M366.0 286.0 L388.0 286.0" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M380.0 278.0 L388.0 286.0 L380.0 294.0" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1" y="1" width="413" height="310" rx="15" fill="none" stroke="#24324A" stroke-width="2"/>
+</svg>
