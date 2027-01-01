@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="312" viewBox="0 0 415 312" role="img" aria-labelledby="t" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">Smart Irrigation: Three chained models behind one FastAPI request.</title>
+<style>@media (prefers-reduced-motion:no-preference){
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out}
+.show{animation:show .6s 1.2s ease-out backwards}
+.flow{animation:flow 6s linear infinite}
+.ping,.lock,.blink{transform-box:fill-box;transform-origin:center}
+.ping{animation:ping 6s ease-out infinite}
+.lock{animation:lock 6s ease-out infinite}
+.blink{animation:blink 6s infinite}
+.fill{transform-box:fill-box;transform-origin:left;animation:fill 6s ease-out infinite}
+.late{animation:late 6s infinite}
+.scan{animation:scan 6s ease-in-out infinite}
+.lit{animation:lit 6s infinite}
+.turn{transform-origin:330px 72px;animation:turn 6s 3.2s ease-in-out infinite}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes show{from{opacity:0}}
+@keyframes flow{from{stroke-dashoffset:14}22%,to{stroke-dashoffset:-100}}
+@keyframes ping{from{opacity:.9;transform:scale(1)}18%,to{opacity:0;transform:scale(1.3)}}
+@keyframes lock{from{transform:scale(1.14)}8%,to{transform:scale(1)}}
+@keyframes blink{from,57%,61%,to{transform:scaleY(1)}59%{transform:scaleY(.1)}}
+@keyframes fill{from{transform:scaleX(0)}14%,to{transform:scaleX(1)}}
+@keyframes late{from,9%{opacity:0}14%,to{opacity:1}}
+@keyframes scan{from{opacity:0;transform:translateY(0)}3%,22%{opacity:1}25%,to{opacity:0;transform:translateY(104px)}}
+@keyframes lit{from,16%,to{opacity:0}4%{opacity:1}}
+@keyframes turn{30%,to{transform:rotate(360deg)}}
+}</style>
+<defs><clipPath id="c"><rect x="0" y="0" width="415" height="312" rx="16" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<g clip-path="url(#c)"><rect x="0" y="0" width="415" height="312" rx="0" fill="#FFFFFF" stroke="none" stroke-width="2"/><rect x="0" y="0" width="415" height="166" rx="0" fill="#EDF3FC" stroke="none" stroke-width="2"/></g>
+<path d="M36 128 C90 112 130 142 190 128 S310 114 380 128" fill="none" stroke="#8496B0" stroke-width="2.5"/>
+<path d="M118.0 72.0 L296.0 72.0" fill="none" stroke="#8496B0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path class="flow" d="M120 72 H171" pathLength="100" fill="none" stroke="#2563EB" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:0.5s"/>
+<path class="flow" d="M243 72 H294" pathLength="100" fill="none" stroke="#2563EB" stroke-width="7" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:2.1s"/>
+<g class="ping" opacity="0" style="animation-delay:0.0s"><circle cx="84.0" cy="72.0" r="37" fill="none" stroke="#2563EB" stroke-width="3"/></g>
+<circle cx="84.0" cy="72.0" r="36" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.5"/>
+<g class="ping" opacity="0" style="animation-delay:1.6s"><circle cx="207.0" cy="72.0" r="37" fill="none" stroke="#2563EB" stroke-width="3"/></g>
+<circle cx="207.0" cy="72.0" r="36" fill="#FFFFFF" stroke="#2563EB" stroke-width="3.5"/>
+<g class="ping" opacity="0" style="animation-delay:3.2s"><circle cx="330.0" cy="72.0" r="37" fill="none" stroke="#B45309" stroke-width="3"/></g>
+<circle cx="330.0" cy="72.0" r="36" fill="#FFFFFF" stroke="#B45309" stroke-width="3.5"/>
+<path d="M84 50 C96 66 101 73 101 80 A17 17 0 0 1 67 80 C67 73 72 66 84 50Z" fill="#2563EB"/>
+<path d="M192.0 73.0 L203.0 84.0 L223.0 61.0" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M330.0 72.0 L343.0 80.0" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<g class="turn"><path d="M330.0 72.0 L330.0 52.0" fill="none" stroke="#0B1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" /></g>
+<text x="84" y="150" font-size="17" font-weight="600" fill="#0B1220" text-anchor="middle">Forecast</text>
+<text x="207" y="150" font-size="17" font-weight="600" fill="#0B1220" text-anchor="middle">Decide</text>
+<text x="330" y="150" font-size="17" font-weight="600" fill="#0B1220" text-anchor="middle">How long</text>
+<g fill="#0B1220" transform="translate(24 206) scale(0.0270 -0.0270)"><path transform="translate(0 0)" d="M309 -14Q228 -14 166 15Q104 44 69 98Q34 152 34 228V256H164V228Q164 165 203 134Q242 102 309 102Q377 102 410 129Q444 156 444 198Q444 227 428 245Q411 263 380 274Q348 286 303 296L280 301Q208 317 156 342Q105 366 78 406Q50 446 50 510Q50 574 80 620Q111 665 166 690Q222 714 297 714Q372 714 430 688Q489 663 522 612Q556 562 556 486V456H426V486Q426 526 410 550Q395 575 366 586Q337 598 297 598Q237 598 208 576Q180 553 180 514Q180 488 194 470Q207 452 234 440Q261 428 303 419L326 414Q401 398 456 373Q512 348 543 307Q574 266 574 202Q574 138 542 90Q509 41 450 14Q390 -14 309 -14Z"/><path transform="translate(598 0)" d="M70 0V496H194V442H212Q225 467 255 486Q285 504 334 504Q387 504 419 484Q451 463 468 430H486Q503 462 534 483Q565 504 622 504Q668 504 706 484Q743 465 766 426Q788 386 788 326V0H662V317Q662 358 641 378Q620 399 582 399Q539 399 516 372Q492 344 492 293V0H366V317Q366 358 345 378Q324 399 286 399Q243 399 220 372Q196 344 196 293V0Z"/><path transform="translate(1444 0)" d="M224 -14Q171 -14 129 4Q87 23 62 58Q38 94 38 145Q38 196 62 230Q87 265 130 282Q174 300 230 300H366V328Q366 363 344 386Q322 408 274 408Q227 408 204 386Q181 365 174 331L58 370Q70 408 96 440Q123 471 168 490Q212 510 276 510Q374 510 431 461Q488 412 488 319V134Q488 104 516 104H556V0H472Q435 0 411 18Q387 36 387 66V67H368Q364 55 350 36Q336 16 306 1Q276 -14 224 -14ZM246 88Q299 88 332 118Q366 147 366 196V206H239Q204 206 184 191Q164 176 164 149Q164 122 185 105Q206 88 246 88Z"/><path transform="translate(2014 0)" d="M70 0V496H194V440H212Q223 470 248 484Q274 498 308 498H368V386H306Q258 386 227 360Q196 335 196 282V0Z"/><path transform="translate(2402 0)" d="M260 0Q211 0 180 30Q150 61 150 112V392H26V496H150V650H276V496H412V392H276V134Q276 104 304 104H400V0Z"/><path transform="translate(3096 0)" d="M66 0V700H198V0Z"/><path transform="translate(3352 0)" d="M70 0V496H194V440H212Q223 470 248 484Q274 498 308 498H368V386H306Q258 386 227 360Q196 335 196 282V0Z"/><path transform="translate(3740 0)" d="M70 0V496H194V440H212Q223 470 248 484Q274 498 308 498H368V386H306Q258 386 227 360Q196 335 196 282V0Z"/><path transform="translate(4128 0)" d="M70 0V496H196V0ZM133 554Q99 554 76 576Q52 598 52 634Q52 670 76 692Q99 714 133 714Q168 714 191 692Q214 670 214 634Q214 598 191 576Q168 554 133 554Z"/><path transform="translate(4386 0)" d="M46 246V262Q46 340 77 396Q108 451 160 480Q211 510 272 510Q340 510 375 486Q410 462 426 436H444V496H568V-88Q568 -139 538 -170Q508 -200 458 -200H126V-90H414Q442 -90 442 -60V69H424Q414 53 396 36Q378 20 348 9Q318 -2 272 -2Q211 -2 160 28Q108 57 77 112Q46 168 46 246ZM308 108Q366 108 405 145Q444 182 444 249V259Q444 327 406 364Q367 400 308 400Q250 400 211 364Q172 327 172 259V249Q172 182 211 145Q250 108 308 108Z"/><path transform="translate(5016 0)" d="M224 -14Q171 -14 129 4Q87 23 62 58Q38 94 38 145Q38 196 62 230Q87 265 130 282Q174 300 230 300H366V328Q366 363 344 386Q322 408 274 408Q227 408 204 386Q181 365 174 331L58 370Q70 408 96 440Q123 471 168 490Q212 510 276 510Q374 510 431 461Q488 412 488 319V134Q488 104 516 104H556V0H472Q435 0 411 18Q387 36 387 66V67H368Q364 55 350 36Q336 16 306 1Q276 -14 224 -14ZM246 88Q299 88 332 118Q366 147 366 196V206H239Q204 206 184 191Q164 176 164 149Q164 122 185 105Q206 88 246 88Z"/><path transform="translate(5586 0)" d="M260 0Q211 0 180 30Q150 61 150 112V392H26V496H150V650H276V496H412V392H276V134Q276 104 304 104H400V0Z"/><path transform="translate(6034 0)" d="M70 0V496H196V0ZM133 554Q99 554 76 576Q52 598 52 634Q52 670 76 692Q99 714 133 714Q168 714 191 692Q214 670 214 634Q214 598 191 576Q168 554 133 554Z"/><path transform="translate(6292 0)" d="M306 -14Q232 -14 173 16Q114 46 80 103Q46 160 46 240V256Q46 336 80 393Q114 450 173 480Q232 510 306 510Q380 510 439 480Q498 450 532 393Q566 336 566 256V240Q566 160 532 103Q498 46 439 16Q380 -14 306 -14ZM306 98Q364 98 402 136Q440 173 440 243V253Q440 323 402 360Q365 398 306 398Q248 398 210 360Q172 323 172 253V243Q172 173 210 136Q248 98 306 98Z"/><path transform="translate(6896 0)" d="M70 0V496H194V431H212Q224 457 257 480Q290 504 357 504Q415 504 458 478Q502 451 526 404Q550 358 550 296V0H424V286Q424 342 396 370Q369 398 318 398Q260 398 228 360Q196 321 196 252V0Z"/></g>
+<text x="24" y="234" font-size="18" font-weight="400" fill="#475569" text-anchor="start">Three chained models behind one</text>
+<text x="24" y="258" font-size="18" font-weight="400" fill="#475569" text-anchor="start">FastAPI request.</text>
+<text x="24" y="292" font-size="17" font-weight="600" fill="#0B1220" text-anchor="start">Case study</text>
+<path d="M366.0 286.0 L388.0 286.0" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M380.0 278.0 L388.0 286.0 L380.0 294.0" fill="none" stroke="#2563EB" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="1" y="1" width="413" height="310" rx="15" fill="none" stroke="#CBD7E8" stroke-width="2"/>
+</svg>

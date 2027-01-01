@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="t" font-family="'Segoe UI', system-ui, -apple-system, Helvetica, Arial, sans-serif">
+<title id="t">Gujuri Alekha, Data Scientist &amp; AI / ML Engineer. Weekly sales of one product, then a four-week forecast with its 80% band.</title>
+<style>@media (prefers-reduced-motion:no-preference){
+.draw{stroke-dasharray:1;animation:draw 1.4s ease-out}
+.show{animation:show .6s 1.2s ease-out backwards}
+.flow{animation:flow 6s linear infinite}
+.ping,.lock,.blink{transform-box:fill-box;transform-origin:center}
+.ping{animation:ping 6s ease-out infinite}
+.lock{animation:lock 6s ease-out infinite}
+.blink{animation:blink 6s infinite}
+.fill{transform-box:fill-box;transform-origin:left;animation:fill 6s ease-out infinite}
+.late{animation:late 6s infinite}
+.scan{animation:scan 6s ease-in-out infinite}
+.lit{animation:lit 6s infinite}
+.turn{transform-origin:330px 72px;animation:turn 6s 3.2s ease-in-out infinite}
+@keyframes draw{from{stroke-dashoffset:1}}
+@keyframes show{from{opacity:0}}
+@keyframes flow{from{stroke-dashoffset:14}22%,to{stroke-dashoffset:-100}}
+@keyframes ping{from{opacity:.9;transform:scale(1)}18%,to{opacity:0;transform:scale(1.3)}}
+@keyframes lock{from{transform:scale(1.14)}8%,to{transform:scale(1)}}
+@keyframes blink{from,57%,61%,to{transform:scaleY(1)}59%{transform:scaleY(.1)}}
+@keyframes fill{from{transform:scaleX(0)}14%,to{transform:scaleX(1)}}
+@keyframes late{from,9%{opacity:0}14%,to{opacity:1}}
+@keyframes scan{from{opacity:0;transform:translateY(0)}3%,22%{opacity:1}25%,to{opacity:0;transform:translateY(104px)}}
+@keyframes lit{from,16%,to{opacity:0}4%{opacity:1}}
+@keyframes turn{30%,to{transform:rotate(360deg)}}
+}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset=".35" stop-color="#070B14"/><stop offset="1" stop-color="#0F1E38"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3B82F6" stop-opacity=".28"/><stop offset="1" stop-color="#3B82F6" stop-opacity="0"/></linearGradient><clipPath id="c"><rect x="0" y="0" width="1200" height="560" rx="20" fill="#fff" stroke="none" stroke-width="2"/></clipPath></defs>
+<g clip-path="url(#c)"><rect x="0" y="0" width="1200" height="560" rx="20" fill="url(#g)" stroke="none" stroke-width="2"/>
+<polygon class="show" points="0.0,560.0 0.0,474.5 34.2,387.1 68.5,400.6 102.7,432.8 137.0,453.0 171.2,434.2 205.5,428.8 239.7,444.9 273.9,458.3 308.2,397.9 342.4,459.7 376.7,389.8 410.9,410.0 445.2,415.3 479.4,438.2 513.6,387.1 547.9,329.3 582.1,430.1 616.4,384.4 650.6,443.6 684.8,289.0 719.1,287.7 753.3,412.7 787.6,419.4 821.8,411.3 856.1,483.9 890.3,487.9 924.5,461.0 958.8,465.1 993.0,318.6 993.0,560.0" fill="url(#a)"/>
+<polygon class="show" points="993.0,318.6 1027.3,334.7 1061.5,301.1 1095.8,293.1 1130.0,318.6 1130.0,450.3 1095.8,426.1 1061.5,434.2 1027.3,451.6" fill="#D97706" fill-opacity=".24"/>
+<path d="M0.0 474.5 L34.2 387.1 L68.5 400.6 L102.7 432.8 L137.0 453.0 L171.2 434.2 L205.5 428.8 L239.7 444.9 L273.9 458.3 L308.2 397.9 L342.4 459.7 L376.7 389.8 L410.9 410.0 L445.2 415.3 L479.4 438.2 L513.6 387.1 L547.9 329.3 L582.1 430.1 L616.4 384.4 L650.6 443.6 L684.8 289.0 L719.1 287.7 L753.3 412.7 L787.6 419.4 L821.8 411.3 L856.1 483.9 L890.3 487.9 L924.5 461.0 L958.8 465.1 L993.0 318.6" fill="none" stroke="#3B82F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" class="draw" pathLength="1"/>
+<path class="flow" d="M0.0 474.5 L34.2 387.1 L68.5 400.6 L102.7 432.8 L137.0 453.0 L171.2 434.2 L205.5 428.8 L239.7 444.9 L273.9 458.3 L308.2 397.9 L342.4 459.7 L376.7 389.8 L410.9 410.0 L445.2 415.3 L479.4 438.2 L513.6 387.1 L547.9 329.3 L582.1 430.1 L616.4 384.4 L650.6 443.6 L684.8 289.0 L719.1 287.7 L753.3 412.7 L787.6 419.4 L821.8 411.3 L856.1 483.9 L890.3 487.9 L924.5 461.0 L958.8 465.1 L993.0 318.6" pathLength="100" fill="none" stroke="#F8FAFC" stroke-width="6" stroke-linecap="butt" stroke-dasharray="14 300" stroke-dashoffset="14" style="animation-delay:1.6s"/>
+<g class="ping" opacity="0" style="animation-delay:2.8s"><circle cx="1130.0" cy="369.7" r="16" fill="none" stroke="#D97706" stroke-width="3"/></g>
+<g class="show"><path d="M993.0 318.6 L1027.3 384.4 L1061.5 356.2 L1095.8 346.8 L1130.0 369.7" fill="none" stroke="#D97706" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="993.0" cy="318.6" r="9" fill="#3B82F6" stroke="#070B14" stroke-width="4"/>
+<circle cx="1130.0" cy="369.7" r="9" fill="#D97706" stroke="#070B14" stroke-width="4"/></g></g>
+<g fill="#F8FAFC" transform="translate(56 150) scale(0.1280 -0.1280)"><path transform="translate(0 0)" d="M308 -14Q236 -14 178 18Q119 51 84 114Q50 176 50 266V434Q50 569 126 642Q202 714 332 714Q461 714 532 646Q602 577 602 460V456H472V464Q472 501 456 531Q441 561 410 578Q379 596 332 596Q262 596 222 553Q182 510 182 436V264Q182 191 222 146Q262 102 334 102Q406 102 439 140Q472 178 472 236V246H306V358H602V0H480V67H462Q455 50 440 31Q424 12 393 -1Q362 -14 308 -14Z"/><path transform="translate(642 0)" d="M259 -8Q201 -8 158 18Q114 45 90 92Q66 139 66 200V496H192V210Q192 154 220 126Q247 98 298 98Q356 98 388 136Q420 175 420 244V496H546V0H422V65H404Q392 40 359 16Q326 -8 259 -8Z"/><path transform="translate(1238 0)" d="M-22 -200V-92H44Q72 -92 72 -62V496H198V-88Q198 -139 168 -170Q138 -200 88 -200ZM135 554Q101 554 78 576Q54 598 54 634Q54 670 78 692Q101 714 135 714Q170 714 193 692Q216 670 216 634Q216 598 193 576Q170 554 135 554Z"/><path transform="translate(1486 0)" d="M259 -8Q201 -8 158 18Q114 45 90 92Q66 139 66 200V496H192V210Q192 154 220 126Q247 98 298 98Q356 98 388 136Q420 175 420 244V496H546V0H422V65H404Q392 40 359 16Q326 -8 259 -8Z"/><path transform="translate(2082 0)" d="M70 0V496H194V440H212Q223 470 248 484Q274 498 308 498H368V386H306Q258 386 227 360Q196 335 196 282V0Z"/><path transform="translate(2458 0)" d="M70 0V496H196V0ZM133 554Q99 554 76 576Q52 598 52 634Q52 670 76 692Q99 714 133 714Q168 714 191 692Q214 670 214 634Q214 598 191 576Q168 554 133 554Z"/><path transform="translate(2938 0)" d="M18 0 202 700H432L616 0H480L442 154H192L154 0ZM223 276H411L326 617H308Z"/><path transform="translate(3552 0)" d="M70 0V700H196V0Z"/><path transform="translate(3798 0)" d="M296 -14Q222 -14 166 18Q109 49 78 106Q46 164 46 242V254Q46 332 77 390Q108 447 164 478Q220 510 294 510Q367 510 421 478Q475 445 505 388Q535 330 535 254V211H174Q176 160 212 128Q248 96 300 96Q353 96 378 119Q403 142 416 170L519 116Q505 90 478 60Q452 29 408 8Q364 -14 296 -14ZM175 305H407Q403 348 372 374Q342 400 293 400Q242 400 212 374Q182 348 175 305Z"/><path transform="translate(4355 0)" d="M70 0V700H196V313H214L378 496H542L313 256L550 0H388L214 197H196V0Z"/><path transform="translate(4899 0)" d="M70 0V700H196V435H214Q222 451 239 467Q256 483 284 494Q313 504 357 504Q415 504 458 478Q502 451 526 404Q550 358 550 296V0H424V286Q424 342 396 370Q369 398 318 398Q260 398 228 360Q196 321 196 252V0Z"/><path transform="translate(5495 0)" d="M224 -14Q171 -14 129 4Q87 23 62 58Q38 94 38 145Q38 196 62 230Q87 265 130 282Q174 300 230 300H366V328Q366 363 344 386Q322 408 274 408Q227 408 204 386Q181 365 174 331L58 370Q70 408 96 440Q123 471 168 490Q212 510 276 510Q374 510 431 461Q488 412 488 319V134Q488 104 516 104H556V0H472Q435 0 411 18Q387 36 387 66V67H368Q364 55 350 36Q336 16 306 1Q276 -14 224 -14ZM246 88Q299 88 332 118Q366 147 366 196V206H239Q204 206 184 191Q164 176 164 149Q164 122 185 105Q206 88 246 88Z"/></g>
+<text x="62" y="212" font-size="36" font-weight="400" fill="#A9B6CA" text-anchor="start">Data Scientist &amp; AI / ML Engineer</text>
+<text x="1130" y="270" font-size="24" font-weight="600" fill="#F8FAFC" text-anchor="end">Next 4 weeks, 80% band</text>
+<text x="56" y="532" font-size="24" font-weight="400" fill="#A9B6CA" text-anchor="start">StockWise forecast for one grocery product, on Walmart sales data</text>
+<rect x="1" y="1" width="1198" height="558" rx="19" fill="none" stroke="#24324A" stroke-width="2"/>
+</svg>
